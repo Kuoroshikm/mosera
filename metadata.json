@@ -1,0 +1,6 @@
+{
+  "name": "Classical Art Museum",
+  "description": "Preserving history, celebrating timeless beauty. Curated digital showcase of Greek, Roman, Renaissance, and Baroque classical art.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
